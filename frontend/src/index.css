@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .form-input, .form-select, .form-textarea {
+    @apply block w-full rounded-md border-slate-300 shadow-sm focus:border-sky-500 focus:ring focus:ring-sky-500 focus:ring-opacity-50 transition duration-150 ease-in-out;
+  }
+}
+
+@layer components {
+  .calendar-container .react-calendar {
+    @apply w-full border-none rounded-2xl bg-white p-4 sm:p-6 shadow-lg;
+  }
+
+  /* Navigation: << < tháng > >> */
+  .calendar-container .react-calendar__navigation {
+    @apply flex items-center justify-between h-12 mb-4;
+  }
+  .calendar-container .react-calendar__navigation__label {
+    @apply font-bold text-lg text-slate-800 flex-grow text-center;
+  }
+  .calendar-container .react-calendar__navigation button {
+    @apply text-slate-500 font-semibold text-lg min-w-0 px-2 py-2 rounded-lg hover:bg-slate-100 transition-colors;
+  }
+  .calendar-container .react-calendar__navigation button:disabled {
+    @apply text-slate-300 cursor-not-allowed hover:bg-transparent;
+  }
+
+  /* Tên các ngày trong tuần: TH.2, TH.3 ... */
+  .calendar-container .react-calendar__month-view__weekdays {
+    @apply text-center text-xs font-semibold text-slate-400 uppercase mb-2;
+  }
+  .calendar-container .react-calendar__month-view__weekdays__weekday {
+    @apply pb-2;
+  }
+  
+  /* Các ô ngày trong lịch */
+  .calendar-container .react-calendar__tile {
+    /* Quan trọng: Sửa lỗi hiển thị badge */
+    @apply relative; 
+    @apply text-slate-700 aspect-square flex items-center justify-center rounded-lg p-2 text-sm hover:bg-sky-100/70 transition-colors duration-150;
+  }
+  
+  /* Ngày của tháng trước/sau */
+  .calendar-container .react-calendar__month-view__days__day--neighboringMonth {
+    @apply text-slate-300;
+  }
+
+  /* Ngày hôm nay */
+  .calendar-container .react-calendar__tile--now {
+    @apply font-bold text-sky-600 bg-sky-50;
+  }
+  .calendar-container .react-calendar__tile--now:hover {
+    @apply bg-sky-100;
+  }
+  
+  /* Ngày được chọn (active) */
+  .calendar-container .react-calendar__tile--active {
+    @apply bg-sky-200/80 text-sky-800 font-bold shadow-inner;
+  }
+  .calendar-container .react-calendar__tile--active:hover {
+    @apply bg-sky-200;
+  }
+
+  /* === BỔ SUNG KHỐI NÀY ĐỂ TẠO LƯỚI PHÂN CÁCH === */
+  .calendar-container .react-calendar__month-view__days {
+    @apply divide-y divide-x divide-slate-200 border-r border-b border-slate-200;
+  }
+  /* ================================================ */
+
+  .calendar-container .react-calendar__tile {
+    /* Quan trọng: Vẫn giữ @apply relative; */
+    @apply relative; 
+    /* @apply text-slate-700 aspect-square flex items-center justify-center rounded-none p-2 text-sm hover:bg-sky-100/70 transition-colors duration-150; */
+    /* Bỏ bo góc của từng ô để lưới liền mạch */
+  }
+}
