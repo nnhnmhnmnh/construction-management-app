@@ -1,0 +1,110 @@
+[{
+  "_id": {
+    "$oid": "6833eb4cf70cfbad3e031a08"
+  },
+  "name": "Nguyễn Văn A",
+  "email": "nguyenvana@gmail.com",
+  "phone": "0901234567",
+  "createdAt": "2025-03-28T08:00:00Z",
+  "updatedAt": "2025-03-28T14:00:00Z",
+  "address": "123 Lý Thường Kiệt, P.7, Q.Tân Bình, TP.HCM"
+},
+{
+  "_id": {
+    "$oid": "6833eb4cf70cfbad3e031a09"
+  },
+  "name": "Trần Thị B",
+  "email": "tranthib@gmail.com",
+  "phone": "0912345678",
+  "createdAt": "2025-03-28T08:00:00Z",
+  "updatedAt": "2025-03-29T08:00:00Z",
+  "address": "45 Nguyễn Trãi, P.Bến Thành, Q.1, TP.HCM"
+},
+{
+  "_id": {
+    "$oid": "6833eb4cf70cfbad3e031a0a"
+  },
+  "name": "Lê Văn C",
+  "email": "levanc@gmail.com",
+  "phone": "0923456789",
+  "createdAt": "2025-03-28T08:00:00Z",
+  "updatedAt": "2025-03-30T08:00:00Z",
+  "address": "78 Lê Văn Sỹ, P.13, Q.Phú Nhuận, TP.HCM"
+},
+{
+  "_id": {
+    "$oid": "6833eb4cf70cfbad3e031a0b"
+  },
+  "name": "Phạm Thị D",
+  "email": "phamthid@gmail.com",
+  "phone": "0934567890",
+  "createdAt": "2025-03-28T08:00:00Z",
+  "updatedAt": "2025-03-30T14:00:00Z",
+  "address": "59 Hoàng Hoa Thám, P.12, Q.Tân Bình, TP.HCM"
+},
+{
+  "_id": {
+    "$oid": "6833eb4cf70cfbad3e031a0c"
+  },
+  "name": "Hoàng Văn E",
+  "email": "hoangvane@gmail.com",
+  "phone": "0945678901",
+  "createdAt": "2025-03-28T08:00:00Z",
+  "updatedAt": "2025-03-31T08:00:00Z",
+  "address": "Số 9 Nguyễn Hữu Thọ, P.Tân Hưng, Q.7, TP.HCM"
+},
+{
+  "_id": {
+    "$oid": "6833eb4cf70cfbad3e031a0d"
+  },
+  "name": "Công ty TNHH ABC",
+  "email": "hung77528@gmail.com",
+  "phone": "02812345678",
+  "createdAt": "2025-03-28T08:00:00Z",
+  "updatedAt": "2025-03-28T10:00:00Z",
+  "address": "12B Đinh Tiên Hoàng, P.Đa Kao, Q.1, TP.HCM"
+},
+{
+  "_id": {
+    "$oid": "6833eb4cf70cfbad3e031a0e"
+  },
+  "name": "Công ty CP XD & TM DEF",
+  "email": "info@thanhdat.vn",
+  "phone": "02823456789",
+  "createdAt": "2025-03-28T08:00:00Z",
+  "updatedAt": "2025-03-29T14:00:00Z",
+  "address": "10A Quốc lộ 13, P.Hiệp Bình Chánh, TP.Thủ Đức, TP.HCM"
+},
+{
+  "_id": {
+    "$oid": "6833eb4cf70cfbad3e031a0f"
+  },
+  "name": "CTY TNHH Thiết Bị Công Nghiệp X",
+  "email": "sales@minhphatind.vn",
+  "phone": "02834567890",
+  "createdAt": "2025-03-28T08:00:00Z",
+  "updatedAt": "2025-03-30T15:00:00Z",
+  "address": "31 Phan Đăng Lưu, P.3, Q.Bình Thạnh, TP.HCM"
+},
+{
+  "_id": {
+    "$oid": "6833eb4cf70cfbad3e031a10"
+  },
+  "name": "Công ty TNHH VLXD Y",
+  "email": "admin@anbinhmaterials.vn",
+  "phone": "02845678901",
+  "createdAt": "2025-03-28T08:00:00Z",
+  "updatedAt": "2025-03-31T08:00:00Z",
+  "address": "243 Nguyễn Văn Cừ, P.Nguyễn Cư Trinh, Q.1, TP.HCM"
+},
+{
+  "_id": {
+    "$oid": "6833eb4cf70cfbad3e031a11"
+  },
+  "name": "CTCP Tư Vấn Xây Dựng Z",
+  "email": "contact@hungthinhjsc.vn",
+  "phone": "02856789012",
+  "createdAt": "2025-03-28T08:00:00Z",
+  "updatedAt": "2025-03-31T15:00:00Z",
+  "address": "112 Trần Não, P.Bình An, TP.Thủ Đức, TP.HCM"
+}]

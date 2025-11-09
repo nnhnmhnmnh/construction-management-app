@@ -1,0 +1,167 @@
+[{
+  "_id": {
+    "$oid": "683ae22f8a9b0c1d2e3f4a01"
+  },
+  "orderId": {
+    "$oid": "683ad11a1b2c3d4e5f6a7b01"
+  },
+  "action": "Tạo đơn hàng từ báo giá",
+  "notes": "Đơn hàng đã được xác nhận từ báo giá.",
+  "timestamp": {
+    "$date": "2025-05-21T02:15:30.123Z"
+  },
+  "changes": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683ae22f8a9b0c1d2e3f4a02"
+  },
+  "orderId": {
+    "$oid": "683ad11a1b2c3d4e5f6a7b01"
+  },
+  "action": "Cập nhật địa chỉ giao hàng",
+  "notes": null,
+  "timestamp": {
+    "$date": "2025-05-21T07:48:19.548Z"
+  },
+  "changes": [
+    {
+      "field": "shippingAddress",
+      "oldValue": "12B Đinh Tiên Hoàng, P.Đa Kao, Q.1, TP.HCM",
+      "newValue": "Kho KCN Sóng Thần, Dĩ An, Bình Dương"
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683ae22f8a9b0c1d2e3f4a03"
+  },
+  "orderId": {
+    "$oid": "683ad11a1b2c3d4e5f6a7b01"
+  },
+  "action": "Cập nhật nhiều thông tin đơn hàng",
+  "notes": null,
+  "timestamp": {
+    "$date": "2025-05-22T03:20:10.875Z"
+  },
+  "changes": [
+    {
+      "field": "status",
+      "oldValue": "Chờ xử lý",
+      "newValue": "Đang chuẩn bị hàng"
+    },
+    {
+      "field": "notes",
+      "oldValue": "",
+      "newValue": "Giao hàng gấp trong tuần. Liên hệ Mr. Hùng trước khi giao."
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683ae22f8a9b0c1d2e3f4a04"
+  },
+  "orderId": {
+    "$oid": "683ad11a1b2c3d4e5f6a7b01"
+  },
+  "action": "Cập nhật trạng thái thanh toán",
+  "notes": null,
+  "timestamp": {
+    "$date": "2025-05-23T08:05:45.332Z"
+  },
+  "changes": [
+    {
+      "field": "paymentStatus",
+      "oldValue": "Chưa thanh toán",
+      "newValue": "Đã thanh toán"
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683ae22f8a9b0c1d2e3f4a05"
+  },
+  "orderId": {
+    "$oid": "683ad11a1b2c3d4e5f6a7b01"
+  },
+  "action": "Cập nhật trạng thái đơn hàng",
+  "notes": null,
+  "timestamp": {
+    "$date": "2025-05-26T01:30:55.999Z"
+  },
+  "changes": [
+    {
+      "field": "status",
+      "oldValue": "Đang chuẩn bị hàng",
+      "newValue": "Đang giao hàng"
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683ae22f8a9b0c1d2e3f4a06"
+  },
+  "orderId": {
+    "$oid": "683ad11a1b2c3d4e5f6a7b01"
+  },
+  "action": "Cập nhật ngày giao hàng",
+  "notes": null,
+  "timestamp": {
+    "$date": "2025-05-27T00:00:00.000Z"
+  },
+  "changes": [
+    {
+      "field": "actualDeliveryDate",
+      "oldValue": null,
+      "newValue": "2025-05-27"
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683ae22f8a9b0c1d2e3f4a07"
+  },
+  "orderId": {
+    "$oid": "683ad11a1b2c3d4e5f6a7b01"
+  },
+  "action": "Cập nhật ghi chú đơn hàng",
+  "notes": null,
+  "timestamp": {
+    "$date": "2025-05-27T04:15:25.456Z"
+  },
+  "changes": [
+    {
+      "field": "notes",
+      "oldValue": "Giao hàng gấp trong tuần. Liên hệ Mr. Hùng trước khi giao.",
+      "newValue": "Đã giao đủ hàng và có ký nhận của Mr. Hùng."
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683ae22f8a9b0c1d2e3f4a08"
+  },
+  "orderId": {
+    "$oid": "683ad11a1b2c3d4e5f6a7b01"
+  },
+  "action": "Cập nhật trạng thái đơn hàng",
+  "notes": null,
+  "timestamp": {
+    "$date": "2025-05-27T07:00:15.111Z"
+  },
+  "changes": [
+    {
+      "field": "status",
+      "oldValue": "Đang giao hàng",
+      "newValue": "Hoàn thành"
+    }
+  ],
+  "__v": 0
+}]

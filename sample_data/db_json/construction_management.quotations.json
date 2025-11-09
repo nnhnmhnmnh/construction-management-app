@@ -1,0 +1,202 @@
+[{
+  "_id": {
+    "$oid": "683441128351abe78393a679"
+  },
+  "customerId": {
+    "$oid": "6833eb4cf70cfbad3e031a0c"
+  },
+  "items": [
+    {
+      "productId": {
+        "$oid": "683330052ee0854d8d4a7102"
+      },
+      "quantity": 1,
+      "unitPrice": 18000,
+      "total": 18000,
+      "_id": {
+        "$oid": "683441128351abe78393a67a"
+      }
+    }
+  ],
+  "totalAmount": 18000,
+  "pdfUrl": "quotations/quotation_Hoàng_Văn_E_1748254994448.pdf",
+  "createdAt": {
+    "$date": "2025-04-07T02:17:43.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-07T02:17:43.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683441688351abe78393a686"
+  },
+  "customerId": {
+    "$oid": "6833eb4cf70cfbad3e031a0a"
+  },
+  "items": [
+    {
+      "productId": {
+        "$oid": "683330052ee0854d8d4a7106"
+      },
+      "quantity": 1,
+      "unitPrice": 145000,
+      "total": 145000,
+      "_id": {
+        "$oid": "683441688351abe78393a687"
+      }
+    }
+  ],
+  "totalAmount": 145000,
+  "pdfUrl": "quotations/quotation_Lê_Văn_C_1748255080097.pdf",
+  "createdAt": {
+    "$date": "2025-04-07T03:03:21.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-07T03:03:21.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683441858351abe78393a699"
+  },
+  "customerId": {
+    "$oid": "6833eb4cf70cfbad3e031a08"
+  },
+  "items": [
+    {
+      "productId": {
+        "$oid": "683330052ee0854d8d4a70ff"
+      },
+      "quantity": 2,
+      "unitPrice": 1350,
+      "total": 2700,
+      "_id": {
+        "$oid": "683441858351abe78393a69a"
+      }
+    }
+  ],
+  "totalAmount": 2700,
+  "pdfUrl": "quotations/quotation_Nguyễn_Văn_A_1748255109678.pdf",
+  "createdAt": {
+    "$date": "2025-04-07T07:11:08.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-07T07:11:08.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683441a68351abe78393a6ae"
+  },
+  "customerId": {
+    "$oid": "6833eb4cf70cfbad3e031a11"
+  },
+  "items": [
+    {
+      "productId": {
+        "$oid": "683330052ee0854d8d4a70fe"
+      },
+      "quantity": 3,
+      "unitPrice": 380000,
+      "total": 1140000,
+      "_id": {
+        "$oid": "683441a68351abe78393a6af"
+      }
+    }
+  ],
+  "totalAmount": 1140000,
+  "pdfUrl": "quotations/quotation_CTCP_Tư_Vấn_Xây_Dựng_Z_1748255142369.pdf",
+  "createdAt": {
+    "$date": "2025-04-08T03:28:04.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-08T03:28:04.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683441c08351abe78393a6bb"
+  },
+  "customerId": {
+    "$oid": "6833eb4cf70cfbad3e031a0f"
+  },
+  "items": [
+    {
+      "productId": {
+        "$oid": "683330052ee0854d8d4a7100"
+      },
+      "quantity": 2,
+      "unitPrice": 19500,
+      "total": 39000,
+      "_id": {
+        "$oid": "683441c08351abe78393a6bc"
+      }
+    }
+  ],
+  "totalAmount": 39000,
+  "pdfUrl": "quotations/quotation_CTY_TNHH_Thiết_Bị_Công_Nghiệp_X_1748255168286.pdf",
+  "createdAt": {
+    "$date": "2025-04-08T02:09:12.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-08T02:09:12.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683448badb1498e6756883be"
+  },
+  "customerId": {
+    "$oid": "6833eb4cf70cfbad3e031a0d"
+  },
+  "items": [
+    {
+      "productId": {
+        "$oid": "683330052ee0854d8d4a7100"
+      },
+      "quantity": 1000,
+      "unitPrice": 19500,
+      "total": 19500000,
+      "_id": {
+        "$oid": "683448badb1498e6756883bf"
+      }
+    },
+    {
+      "productId": {
+        "$oid": "683330052ee0854d8d4a70ff"
+      },
+      "quantity": 9000,
+      "unitPrice": 1350,
+      "total": 12150000,
+      "_id": {
+        "$oid": "683448badb1498e6756883c0"
+      }
+    },
+    {
+      "productId": {
+        "$oid": "683330052ee0854d8d4a7105"
+      },
+      "quantity": 10,
+      "unitPrice": 4850000,
+      "total": 48500000,
+      "_id": {
+        "$oid": "683448badb1498e6756883c1"
+      }
+    }
+  ],
+  "totalAmount": 80150000,
+  "pdfUrl": "quotations/quotation_Công_ty_TNHH_ABC_1748256954427.pdf",
+  "createdAt": {
+    "$date": "2025-04-10T09:44:17.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-04-10T09:44:17.000Z"
+  },
+  "__v": 0
+}]

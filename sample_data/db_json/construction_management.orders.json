@@ -1,0 +1,500 @@
+[{
+  "_id": {
+    "$oid": "683ad11a1b2c3d4e5f6a7b01"
+  },
+  "orderCode": 1001,
+  "quotationId": {
+    "$oid": "683448badb1498e6756883be"
+  },
+  "customerId": {
+    "$oid": "6833eb4cf70cfbad3e031a0d"
+  },
+  "customerInfo": {
+    "name": "Công ty TNHH ABC",
+    "email": "hung77528@gmail.com",
+    "phone": "02812345678",
+    "address": "12B Đinh Tiên Hoàng, P.Đa Kao, Q.1, TP.HCM"
+  },
+  "shippingAddress": "Kho KCN Sóng Thần, Dĩ An, Bình Dương",
+  "items": [
+    {
+      "productId": {
+        "$oid": "683330052ee0854d8d4a7100"
+      },
+      "quantity": 1000,
+      "unitPrice": 19500,
+      "total": 19500000,
+      "_id": {
+        "$oid": "683ad11a1b2c3d4e5f6a7b02"
+      }
+    },
+    {
+      "productId": {
+        "$oid": "683330052ee0854d8d4a70ff"
+      },
+      "quantity": 9000,
+      "unitPrice": 1350,
+      "total": 12150000,
+      "_id": {
+        "$oid": "683ad11a1b2c3d4e5f6a7b03"
+      }
+    },
+    {
+      "productId": {
+        "$oid": "683330052ee0854d8d4a7105"
+      },
+      "quantity": 10,
+      "unitPrice": 4850000,
+      "total": 48500000,
+      "_id": {
+        "$oid": "683ad11a1b2c3d4e5f6a7b04"
+      }
+    }
+  ],
+  "totalAmount": 80150000,
+  "status": "Hoàn thành",
+  "paymentStatus": "Đã thanh toán",
+  "expectedDeliveryDate": {
+    "$date": "2025-05-28T00:00:00.000Z"
+  },
+  "actualDeliveryDate": {
+    "$date": "2025-05-27T04:10:00.000Z"
+  },
+  "notes": "Đã giao đủ hàng và có ký nhận của Mr. Hùng.",
+  "createdAt": {
+    "$date": "2025-05-21T02:15:30.123Z"
+  },
+  "updatedAt": {
+    "$date": "2025-06-15T14:01:09.644Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683ad11a1b2c3d4e5f6a7b05"
+  },
+  "orderCode": 1002,
+  "quotationId": {
+    "$oid": "683441a68351abe78393a6ae"
+  },
+  "customerId": {
+    "$oid": "6833eb4cf70cfbad3e031a11"
+  },
+  "customerInfo": {
+    "name": "CTCP Tư Vấn Xây Dựng Z",
+    "email": "contact@hungthinhjsc.vn",
+    "phone": "02856789012",
+    "address": "112 Trần Não, P.Bình An, TP.Thủ Đức, TP.HCM"
+  },
+  "shippingAddress": "112 Trần Não, P.Bình An, TP.Thủ Đức, TP.HCM",
+  "items": [
+    {
+      "productId": {
+        "$oid": "683330052ee0854d8d4a70fe"
+      },
+      "quantity": 3,
+      "unitPrice": 380000,
+      "total": 1140000,
+      "_id": {
+        "$oid": "683ad11a1b2c3d4e5f6a7b06"
+      }
+    }
+  ],
+  "totalAmount": 1140000,
+  "status": "Đang giao hàng",
+  "paymentStatus": "Chưa thanh toán",
+  "expectedDeliveryDate": {
+    "$date": "2025-06-01T17:00:00.000Z"
+  },
+  "actualDeliveryDate": null,
+  "notes": "Tài xế gọi trước 30 phút.",
+  "createdAt": {
+    "$date": "2025-05-22T08:30:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-30T03:10:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683ad11a1b2c3d4e5f6a7b07"
+  },
+  "orderCode": 1003,
+  "quotationId": {
+    "$oid": "683441858351abe78393a699"
+  },
+  "customerId": {
+    "$oid": "6833eb4cf70cfbad3e031a08"
+  },
+  "customerInfo": {
+    "name": "Nguyễn Văn A",
+    "email": "nguyenvana@gmail.com",
+    "phone": "0901234567",
+    "address": "123 Lý Thường Kiệt, P.7, Q.Tân Bình, TP.HCM"
+  },
+  "shippingAddress": "123 Lý Thường Kiệt, P.7, Q.Tân Bình, TP.HCM",
+  "items": [
+    {
+      "productId": {
+        "$oid": "683330052ee0854d8d4a70ff"
+      },
+      "quantity": 2,
+      "unitPrice": 1350,
+      "total": 2700,
+      "_id": {
+        "$oid": "683ad11a1b2c3d4e5f6a7b08"
+      }
+    }
+  ],
+  "totalAmount": 2700,
+  "status": "Hoàn thành",
+  "paymentStatus": "Đã thanh toán",
+  "expectedDeliveryDate": {
+    "$date": "2025-05-26T17:00:00.000Z"
+  },
+  "actualDeliveryDate": {
+    "$date": "2025-05-26T08:00:00.000Z"
+  },
+  "notes": "Khách hàng đã nhận và thanh toán đủ.",
+  "createdAt": {
+    "$date": "2025-05-23T01:45:15.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-26T09:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683ad11a1b2c3d4e5f6a7b09"
+  },
+  "orderCode": 1004,
+  "quotationId": {
+    "$oid": "683441c08351abe78393a6bb"
+  },
+  "customerId": {
+    "$oid": "6833eb4cf70cfbad3e031a0f"
+  },
+  "customerInfo": {
+    "name": "CTY TNHH Thiết Bị Công Nghiệp X",
+    "email": "sales@minhphatind.vn",
+    "phone": "02834567890",
+    "address": "31 Phan Đăng Lưu, P.3, Q.Bình Thạnh, TP.HCM"
+  },
+  "shippingAddress": "31 Phan Đăng Lưu, P.3, Q.Bình Thạnh, TP.HCM",
+  "items": [
+    {
+      "productId": {
+        "$oid": "683330052ee0854d8d4a7100"
+      },
+      "quantity": 2,
+      "unitPrice": 19500,
+      "total": 39000,
+      "_id": {
+        "$oid": "683ad11a1b2c3d4e5f6a7b10"
+      }
+    }
+  ],
+  "totalAmount": 39000,
+  "status": "Chờ xử lý",
+  "paymentStatus": "Chưa thanh toán",
+  "expectedDeliveryDate": {
+    "$date": "2025-06-02T17:00:00.000Z"
+  },
+  "actualDeliveryDate": null,
+  "notes": "",
+  "createdAt": {
+    "$date": "2025-05-26T09:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-26T09:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683ad11a1b2c3d4e5f6a7b11"
+  },
+  "orderCode": 1005,
+  "quotationId": {
+    "$oid": "683441688351abe78393a686"
+  },
+  "customerId": {
+    "$oid": "6833eb4cf70cfbad3e031a0a"
+  },
+  "customerInfo": {
+    "name": "Lê Văn C",
+    "email": "levanc@gmail.com",
+    "phone": "0923456789",
+    "address": "78 Lê Văn Sỹ, P.13, Q.Phú Nhuận, TP.HCM"
+  },
+  "shippingAddress": "Công trình The Sun Avenue, 28 Mai Chí Thọ, An Phú, TP. Thủ Đức",
+  "items": [
+    {
+      "productId": {
+        "$oid": "683330052ee0854d8d4a7106"
+      },
+      "quantity": 1,
+      "unitPrice": 145000,
+      "total": 145000,
+      "_id": {
+        "$oid": "683ad11a1b2c3d4e5f6a7b12"
+      }
+    }
+  ],
+  "totalAmount": 145000,
+  "status": "Đang chuẩn bị hàng",
+  "paymentStatus": "Đã thanh toán",
+  "expectedDeliveryDate": {
+    "$date": "2025-05-29T17:00:00.000Z"
+  },
+  "actualDeliveryDate": null,
+  "notes": "Khách đã chuyển khoản. Giao hàng cho giám sát công trình.",
+  "createdAt": {
+    "$date": "2025-05-27T04:10:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-27T04:10:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683ad11a1b2c3d4e5f6a7b13"
+  },
+  "orderCode": 1006,
+  "quotationId": {
+    "$oid": "683441128351abe78393a679"
+  },
+  "customerId": {
+    "$oid": "6833eb4cf70cfbad3e031a0c"
+  },
+  "customerInfo": {
+    "name": "Hoàng Văn E",
+    "email": "hoangvane@gmail.com",
+    "phone": "0945678901",
+    "address": "Số 9 Nguyễn Hữu Thọ, P.Tân Hưng, Q.7, TP.HCM"
+  },
+  "shippingAddress": "Số 9 Nguyễn Hữu Thọ, P.Tân Hưng, Q.7, TP.HCM",
+  "items": [
+    {
+      "productId": {
+        "$oid": "683330052ee0854d8d4a7102"
+      },
+      "quantity": 1,
+      "unitPrice": 18000,
+      "total": 18000,
+      "_id": {
+        "$oid": "683ad11a1b2c3d4e5f6a7b14"
+      }
+    }
+  ],
+  "totalAmount": 18000,
+  "status": "Đã hủy",
+  "paymentStatus": "Chưa thanh toán",
+  "expectedDeliveryDate": {
+    "$date": "2025-06-05T17:00:00.000Z"
+  },
+  "actualDeliveryDate": null,
+  "notes": "Khách hàng báo hủy do thay đổi thiết kế.",
+  "createdAt": {
+    "$date": "2025-05-28T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-29T02:15:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683ad11a1b2c3d4e5f6a7b15"
+  },
+  "orderCode": 1007,
+  "quotationId": {
+    "$oid": "683448badb1498e6756883be"
+  },
+  "customerId": {
+    "$oid": "6833eb4cf70cfbad3e031a0d"
+  },
+  "customerInfo": {
+    "name": "Công ty TNHH ABC",
+    "email": "hung77528@gmail.com",
+    "phone": "02812345678",
+    "address": "12B Đinh Tiên Hoàng, P.Đa Kao, Q.1, TP.HCM"
+  },
+  "shippingAddress": "12B Đinh Tiên Hoàng, P.Đa Kao, Q.1, TP.HCM",
+  "items": [
+    {
+      "productId": {
+        "$oid": "683330052ee0854d8d4a7105"
+      },
+      "quantity": 1,
+      "unitPrice": 4850000,
+      "total": 4850000,
+      "_id": {
+        "$oid": "683ad11a1b2c3d4e5f6a7b16"
+      }
+    }
+  ],
+  "totalAmount": 4850000,
+  "status": "Đã giao hàng",
+  "paymentStatus": "Đã thanh toán",
+  "expectedDeliveryDate": {
+    "$date": "2025-05-29T17:00:00.000Z"
+  },
+  "actualDeliveryDate": {
+    "$date": "2025-05-28T09:30:00.000Z"
+  },
+  "notes": "Đã giao thành công.",
+  "createdAt": {
+    "$date": "2025-05-28T03:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-28T09:35:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683ad11a1b2c3d4e5f6a7b17"
+  },
+  "orderCode": 1008,
+  "quotationId": {
+    "$oid": "683441a68351abe78393a6ae"
+  },
+  "customerId": {
+    "$oid": "6833eb4cf70cfbad3e031a11"
+  },
+  "customerInfo": {
+    "name": "CTCP Tư Vấn Xây Dựng Z",
+    "email": "contact@hungthinhjsc.vn",
+    "phone": "02856789012",
+    "address": "112 Trần Não, P.Bình An, TP.Thủ Đức, TP.HCM"
+  },
+  "shippingAddress": "Kho số 3, Cảng Cát Lái, TP. Thủ Đức",
+  "items": [
+    {
+      "productId": {
+        "$oid": "683330052ee0854d8d4a70fe"
+      },
+      "quantity": 10,
+      "unitPrice": 380000,
+      "total": 3800000,
+      "_id": {
+        "$oid": "683ad11a1b2c3d4e5f6a7b18"
+      }
+    }
+  ],
+  "totalAmount": 3800000,
+  "status": "Chờ xử lý",
+  "paymentStatus": "Chưa thanh toán",
+  "expectedDeliveryDate": {
+    "$date": "2025-05-30T17:00:00.000Z"
+  },
+  "actualDeliveryDate": null,
+  "notes": "Giao trong giờ hành chính",
+  "createdAt": {
+    "$date": "2025-05-29T08:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-29T08:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683ad11a1b2c3d4e5f6a7b19"
+  },
+  "orderCode": 1009,
+  "quotationId": {
+    "$oid": "683441c08351abe78393a6bb"
+  },
+  "customerId": {
+    "$oid": "6833eb4cf70cfbad3e031a0f"
+  },
+  "customerInfo": {
+    "name": "CTY TNHH Thiết Bị Công Nghiệp X",
+    "email": "sales@minhphatind.vn",
+    "phone": "02834567890",
+    "address": "31 Phan Đăng Lưu, P.3, Q.Bình Thạnh, TP.HCM"
+  },
+  "shippingAddress": "31 Phan Đăng Lưu, P.3, Q.Bình Thạnh, TP.HCM",
+  "items": [
+    {
+      "productId": {
+        "$oid": "683330052ee0854d8d4a7100"
+      },
+      "quantity": 50,
+      "unitPrice": 19500,
+      "total": 975000,
+      "_id": {
+        "$oid": "683ad11a1b2c3d4e5f6a7b20"
+      }
+    }
+  ],
+  "totalAmount": 975000,
+  "status": "Đang chuẩn bị hàng",
+  "paymentStatus": "Chưa thanh toán",
+  "expectedDeliveryDate": {
+    "$date": "2025-05-28T17:00:00.000Z"
+  },
+  "actualDeliveryDate": null,
+  "notes": "Chờ nhập kho vật tư - sẽ giao ngay khi có hàng.",
+  "createdAt": {
+    "$date": "2025-05-27T09:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-29T02:00:00.000Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "683ad11a1b2c3d4e5f6a7b21"
+  },
+  "orderCode": 1010,
+  "quotationId": {
+    "$oid": "683441688351abe78393a686"
+  },
+  "customerId": {
+    "$oid": "6833eb4cf70cfbad3e031a0a"
+  },
+  "customerInfo": {
+    "name": "Lê Văn C",
+    "email": "levanc@gmail.com",
+    "phone": "0923456789",
+    "address": "78 Lê Văn Sỹ, P.13, Q.Phú Nhuận, TP.HCM"
+  },
+  "shippingAddress": "78 Lê Văn Sỹ, P.13, Q.Phú Nhuận, TP.HCM",
+  "items": [
+    {
+      "productId": {
+        "$oid": "683330052ee0854d8d4a7106"
+      },
+      "quantity": 2,
+      "unitPrice": 145000,
+      "total": 290000,
+      "_id": {
+        "$oid": "683ad11a1b2c3d4e5f6a7b22"
+      }
+    }
+  ],
+  "totalAmount": 290000,
+  "status": "Hoàn thành",
+  "paymentStatus": "Đã thanh toán",
+  "expectedDeliveryDate": {
+    "$date": "2025-05-30T17:00:00.000Z"
+  },
+  "actualDeliveryDate": {
+    "$date": "2025-05-30T03:00:00.000Z"
+  },
+  "notes": "Giao hàng và thu tiền mặt thành công",
+  "createdAt": {
+    "$date": "2025-05-30T01:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-05-30T03:05:00.000Z"
+  },
+  "__v": 0
+}]

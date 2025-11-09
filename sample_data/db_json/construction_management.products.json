@@ -1,0 +1,136 @@
+[{
+  "_id": {
+    "$oid": "683330052ee0854d8d4a70fd"
+  },
+  "name": "Xi măng Hà Tiên",
+  "unit": "bao",
+  "price": 92000,
+  "stockQuantity": 500,
+  "reservedQuantity": 500,
+  "createdAt": "2025-03-27T08:00:00Z",
+  "updatedAt": {
+    "$date": "2025-05-26T05:02:59.830Z"
+  },
+  "imageUrl": "products/productImage-1748235779819.jpg"
+},
+{
+  "_id": {
+    "$oid": "683330052ee0854d8d4a70fe"
+  },
+  "name": "Cát vàng xây dựng",
+  "unit": "m³",
+  "price": 380000,
+  "stockQuantity": 297,
+  "reservedQuantity": 55,
+  "createdAt": "2025-03-27T08:00:00Z",
+  "updatedAt": {
+    "$date": "2025-06-08T03:19:56.741Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "683330052ee0854d8d4a70ff"
+  },
+  "name": "Gạch ống Tuynel",
+  "unit": "viên",
+  "price": 1350,
+  "stockQuantity": 20000,
+  "reservedQuantity": 14000,
+  "createdAt": "2025-03-27T08:00:00Z",
+  "updatedAt": {
+    "$date": "2025-05-26T10:55:54.423Z"
+  },
+  "imageUrl": "products/productImage-1748235925133.png"
+},
+{
+  "_id": {
+    "$oid": "683330052ee0854d8d4a7100"
+  },
+  "name": "Thép Việt Nhật D10",
+  "unit": "kg",
+  "price": 19500,
+  "stockQuantity": 1988,
+  "reservedQuantity": 1288,
+  "createdAt": "2025-03-27T08:00:00Z",
+  "updatedAt": {
+    "$date": "2025-06-15T09:01:51.637Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "683330052ee0854d8d4a7101"
+  },
+  "name": "Sơn nước Jotun ngoại thất",
+  "unit": "thùng",
+  "price": 1450000,
+  "stockQuantity": 60,
+  "reservedQuantity": 10,
+  "createdAt": "2025-03-27T08:00:00Z",
+  "updatedAt": "2025-03-30T08:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "683330052ee0854d8d4a7102"
+  },
+  "name": "Ống nước PVC Phi 60",
+  "unit": "mét",
+  "price": 18000,
+  "stockQuantity": 800,
+  "reservedQuantity": 201,
+  "createdAt": "2025-03-27T08:00:00Z",
+  "updatedAt": {
+    "$date": "2025-05-26T10:23:14.440Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "683330052ee0854d8d4a7103"
+  },
+  "name": "Đinh thép 5 phân",
+  "unit": "kg",
+  "price": 24000,
+  "stockQuantity": 150,
+  "reservedQuantity": 40,
+  "createdAt": "2025-03-27T08:00:00Z",
+  "updatedAt": "2025-03-31T08:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "683330052ee0854d8d4a7104"
+  },
+  "name": "Tôn lạnh Hoa Sen 0.45mm",
+  "unit": "m²",
+  "price": 105000,
+  "stockQuantity": 400,
+  "reservedQuantity": 60,
+  "createdAt": "2025-03-27T08:00:00Z",
+  "updatedAt": "2025-03-29T15:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "683330052ee0854d8d4a7105"
+  },
+  "name": "Cửa nhôm Xingfa 4 cánh",
+  "unit": "bộ",
+  "price": 4850000,
+  "stockQuantity": 15,
+  "reservedQuantity": 10,
+  "createdAt": "2025-03-27T08:00:00Z",
+  "updatedAt": {
+    "$date": "2025-05-26T10:55:54.426Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "683330052ee0854d8d4a7106"
+  },
+  "name": "Gạch lát nền 60x60 Viglacera",
+  "unit": "m²",
+  "price": 145000,
+  "stockQuantity": 120,
+  "reservedQuantity": 21,
+  "createdAt": "2025-03-27T08:00:00Z",
+  "updatedAt": {
+    "$date": "2025-05-26T10:24:40.096Z"
+  }
+}]

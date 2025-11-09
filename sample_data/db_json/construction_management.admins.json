@@ -1,0 +1,8 @@
+[{
+  "_id": {
+    "$oid": "6824c36b2df00a13bbbab8a9"
+  },
+  "email": "admin@example.com",
+  "password": "$2b$10$grogmE3PfZ3EwckZgnFo1e5BkM2PcrUkasUsS/sAMe2cZkQHARK8C",
+  "__v": 0
+}]
